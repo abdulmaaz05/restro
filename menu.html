@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Food Menu | CityBite Village Kitchen</title>
+
+  <meta name="description" content="Explore CityBite Village Kitchen food menu with biryani, Mughlai, North Indian, Chinese, fast food, pizza, drinks, desserts, family combos and village delivery meals.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="container topbar-content">
+    <div class="topbar-left">
+      <span>📍 Mau, Uttar Pradesh, India</span>
+      <span>⏰ Open Daily: 10:00 AM - 11:00 PM</span>
+    </div>
+
+    <div class="topbar-right">
+      <a href="tel:918052375063">📞 918052375063</a>
+      <a href="mailto:abdulmaazmurtaza0522@gmail.com">✉️ abdulmaazmurtaza0522@gmail.com</a>
+      <a href="https://wa.me/918052375063" target="_blank">💬 WhatsApp Support</a>
+    </div>
+  </div>
+</div>
+
+<header class="main-header" id="mainHeader">
+  <div class="container navbar">
+
+    <a href="index.html" class="logo">
+      <span class="logo-symbol">🍽</span>
+      <div class="logo-text">
+        <h2>CityBite</h2>
+        <small>Village Kitchen</small>
+      </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">☰</button>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="food-details.html">Food Details</a>
+      <a href="services.html">Services</a>
+      <a href="village-delivery.html">Village Delivery</a>
+      <a href="offers.html">Offers</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="career.html">Career</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-open-btn" id="searchOpenBtn">🔍</button>
+      <button class="search-open-btn open-cart">🛒 <span class="cart-count">0</span></button>
+      <a href="booking.html" class="header-book-btn">Book Table</a>
+    </div>
+
+  </div>
+</header>
+
+<div class="search-overlay" id="searchOverlay">
+  <button class="search-close-btn" id="searchCloseBtn">×</button>
+
+  <div class="search-overlay-box">
+    <span class="section-label">Search Food</span>
+    <h2>Find Your Favourite Dish</h2>
+    <p>Search biryani, paneer, pizza, rolls, desserts, village combo or family meal.</p>
+
+    <div class="search-overlay-form">
+      <input type="text" placeholder="Search food name here..." id="globalSearchInput">
+      <a href="menu.html" class="btn primary-btn">Go To Menu</a>
+    </div>
+
+    <div class="popular-search-tags">
+      <span>Biryani</span>
+      <span>Paneer</span>
+      <span>Pizza</span>
+      <span>Rolls</span>
+      <span>Village Combo</span>
+      <span>Family Pack</span>
+    </div>
+  </div>
+</div>
+
+<section class="menu-hero">
+  <div class="container page-hero-content">
+    <span class="hero-badge">CityBite Food Menu</span>
+
+    <h1>Explore 150+ Fresh Food Items</h1>
+
+    <p>
+      Search, filter, add food to cart and checkout directly on WhatsApp.
+      Choose from biryani, Mughlai, North Indian, Chinese, pizza, rolls,
+      desserts, drinks, family combos and village delivery packs.
+    </p>
+
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <strong>Menu</strong>
+    </div>
+  </div>
+</section>
+
+<section class="menu-filter-section">
+  <div class="container">
+
+    <div class="menu-filter-box">
+
+      <div class="menu-filter-grid">
+
+        <div>
+          <label class="menu-filter-label">Search Food</label>
+          <input
+            type="text"
+            class="menu-search-input"
+            placeholder="Search biryani, paneer, pizza, roll..."
+          >
+        </div>
+
+        <div>
+          <label class="menu-filter-label">Category</label>
+          <select class="menu-filter-select">
+            <option value="all">All Categories</option>
+            <option value="biryani">Biryani</option>
+            <option value="mughlai">Mughlai</option>
+            <option value="north-indian">North Indian</option>
+            <option value="chinese">Chinese</option>
+            <option value="fast-food">Fast Food</option>
+            <option value="pizza">Pizza</option>
+            <option value="rolls">Rolls</option>
+            <option value="drinks">Drinks</option>
+            <option value="desserts">Desserts</option>
+            <option value="combo">Combo</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="menu-filter-label">Veg / Non-Veg</label>
+          <select id="vegFilter" class="menu-filter-select">
+            <option value="all">All</option>
+            <option value="veg">Veg</option>
+            <option value="nonveg">Non-Veg</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="menu-filter-label">Sort Price</label>
+          <select id="sortPrice" class="menu-filter-select">
+            <option value="default">Default</option>
+            <option value="low">Low to High</option>
+            <option value="high">High to Low</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="menu-filter-label">Max Price</label>
+          <input
+            type="range"
+            id="priceRange"
+            min="50"
+            max="2000"
+            value="2000"
+            class="price-filter-input"
+          >
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="section food-menu-section">
+  <div class="container food-menu-layout">
+
+    <div class="food-menu-main">
+
+      <div class="section-heading">
+        <span class="section-label">Full Menu</span>
+        <h2>Order Your Favourite Food</h2>
+        <p>
+          Add dishes to cart and place your order directly through WhatsApp.
+        </p>
+      </div>
+
+      <div class="food-menu-grid">
+
+        <div class="menu-food-card" data-category="biryani" data-type="nonveg" data-price="220">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1563379091339-03246963d51a?auto=format&fit=crop&w=900&q=80" alt="Chicken Dum Biryani">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chicken Dum Biryani</h3>
+            <p>Classic dum biryani with chicken, basmati rice, fried onion and raita.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>25 min</span>
+              <span>Spicy</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹220</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="biryani" data-type="nonveg" data-price="280">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=900&q=80" alt="Mutton Biryani">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Mutton Biryani</h3>
+            <p>Rich mutton biryani with royal spices, basmati rice and slow cooked flavour.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>35 min</span>
+              <span>Premium</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹280</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="biryani" data-type="veg" data-price="160">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=900&q=80" alt="Veg Biryani">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Biryani</h3>
+            <p>Vegetable biryani with paneer, fresh vegetables and aromatic rice.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>22 min</span>
+              <span>Veg</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹160</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="biryani" data-type="nonveg" data-price="180">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?auto=format&fit=crop&w=900&q=80" alt="Egg Biryani">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Egg Biryani</h3>
+            <p>Spicy egg biryani with boiled eggs, rice, masala and salad.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>20 min</span>
+              <span>Medium</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹180</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="mughlai" data-type="nonveg" data-price="260">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80" alt="Butter Chicken">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Butter Chicken</h3>
+            <p>Creamy chicken gravy with butter, tomato, cream and mild spices.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>30 min</span>
+              <span>Creamy</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹260</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="mughlai" data-type="nonveg" data-price="299">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=80" alt="Tandoori Chicken">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Tandoori Chicken</h3>
+            <p>Char-grilled chicken marinated with yogurt and tandoori masala.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>35 min</span>
+              <span>Smoky</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹299</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="mughlai" data-type="nonveg" data-price="240">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1626776876729-bab4369a5a5a?auto=format&fit=crop&w=900&q=80" alt="Chicken Korma">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chicken Korma</h3>
+            <p>Traditional chicken korma cooked in rich onion and cashew gravy.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>30 min</span>
+              <span>Royal</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹240</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="north-indian" data-type="veg" data-price="190">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80" alt="Paneer Tikka">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Paneer Tikka</h3>
+            <p>Grilled paneer cubes with spicy marination, chutney and salad.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>20 min</span>
+              <span>Starter</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹190</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="north-indian" data-type="veg" data-price="210">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80" alt="Paneer Butter Masala">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Paneer Butter Masala</h3>
+            <p>Soft paneer cooked in butter tomato gravy with Indian spices.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>25 min</span>
+              <span>Creamy</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹210</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="north-indian" data-type="veg" data-price="150">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80" alt="Dal Tadka">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Dal Tadka</h3>
+            <p>Yellow dal tempered with ghee, garlic, chilli and Indian spices.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>18 min</span>
+              <span>Classic</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹150</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="north-indian" data-type="veg" data-price="180">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1625398407796-82650a8c135f?auto=format&fit=crop&w=900&q=80" alt="Veg Thali">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Thali</h3>
+            <p>Complete meal with dal, sabzi, rice, roti, salad and sweet.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>25 min</span>
+              <span>Meal</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹180</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="chinese" data-type="veg" data-price="129">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=900&q=80" alt="Veg Hakka Noodles">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Hakka Noodles</h3>
+            <p>Street-style noodles tossed with vegetables and Chinese sauces.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>18 min</span>
+              <span>Chinese</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹129</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+                <div class="menu-food-card" data-category="chinese" data-type="veg" data-price="149">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=900&q=80" alt="Veg Manchurian">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Manchurian</h3>
+            <p>Fried vegetable balls cooked in spicy Chinese gravy with spring onion.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>20 min</span>
+              <span>Chinese</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹149</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="chinese" data-type="veg" data-price="139">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80" alt="Fried Rice">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Fried Rice</h3>
+            <p>Rice tossed with vegetables, sauces, spring onion and Chinese seasoning.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>18 min</span>
+              <span>Rice</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹139</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="fast-food" data-type="veg" data-price="99">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Veg Burger">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Cheese Burger</h3>
+            <p>Soft bun filled with crispy veg patty, cheese, sauces and salad.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>15 min</span>
+              <span>Fast Food</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹99</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="fast-food" data-type="nonveg" data-price="159">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1606755962773-d324e9a13086?auto=format&fit=crop&w=900&q=80" alt="Chicken Burger">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chicken Cheese Burger</h3>
+            <p>Juicy chicken patty with cheese, lettuce, onion and special sauce.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>18 min</span>
+              <span>Popular</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹159</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="fast-food" data-type="veg" data-price="89">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=900&q=80" alt="French Fries">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Masala French Fries</h3>
+            <p>Crispy fries tossed with peri peri masala and served with dip.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>12 min</span>
+              <span>Snack</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹89</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="rolls" data-type="veg" data-price="99">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=80" alt="Paneer Roll">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Paneer Kathi Roll</h3>
+            <p>Soft paratha roll filled with spicy paneer, onion, sauces and salad.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>16 min</span>
+              <span>Roll</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹99</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="rolls" data-type="nonveg" data-price="129">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1626776876729-bab4369a5a5a?auto=format&fit=crop&w=900&q=80" alt="Chicken Roll">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chicken Kathi Roll</h3>
+            <p>Juicy chicken filling wrapped in paratha with onion and spicy sauces.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>18 min</span>
+              <span>Spicy</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹129</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="rolls" data-type="nonveg" data-price="119">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=900&q=80" alt="Egg Roll">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Double Egg Roll</h3>
+            <p>Paratha roll filled with double egg, onion, chilli sauce and spices.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>15 min</span>
+              <span>Egg</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹119</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="pizza" data-type="veg" data-price="199">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=900&q=80" alt="Cheese Pizza">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Cheese Burst Pizza</h3>
+            <p>Loaded cheese pizza with soft base, herbs and rich tomato sauce.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>22 min</span>
+              <span>Cheesy</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹199</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="pizza" data-type="veg" data-price="249">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Veg</span>
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80" alt="Farmhouse Pizza">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Farmhouse Pizza</h3>
+            <p>Pizza topped with onion, capsicum, tomato, corn, cheese and herbs.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>25 min</span>
+              <span>Family</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹249</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="pizza" data-type="nonveg" data-price="299">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Non-Veg</span>
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=900&q=80" alt="Chicken Pizza">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chicken Tikka Pizza</h3>
+            <p>Spicy chicken tikka toppings with cheese, onion and capsicum.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>28 min</span>
+              <span>Premium</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹299</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+                <div class="menu-food-card" data-category="drinks" data-type="veg" data-price="79">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Cold</span>
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80" alt="Cold Coffee">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Cold Coffee</h3>
+            <p>Rich chilled coffee blended with milk, ice cream and chocolate syrup.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>5 min</span>
+              <span>Beverage</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹79</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="drinks" data-type="veg" data-price="69">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Fresh</span>
+            <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=900&q=80" alt="Mango Shake">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Mango Shake</h3>
+            <p>Fresh mango blended with chilled milk and vanilla ice cream.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★☆</span>
+              <span>5 min</span>
+              <span>Seasonal</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹69</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="drinks" data-type="veg" data-price="59">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Fresh</span>
+            <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=900&q=80" alt="Sweet Lassi">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Sweet Lassi</h3>
+            <p>Traditional Punjabi lassi prepared with fresh curd and dry fruits.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>4 min</span>
+              <span>Refreshing</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹59</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="desserts" data-type="veg" data-price="99">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Sweet</span>
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80" alt="Chocolate Brownie">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Chocolate Brownie</h3>
+            <p>Soft chocolate brownie served with vanilla ice cream and syrup.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>8 min</span>
+              <span>Dessert</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹99</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="desserts" data-type="veg" data-price="69">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Indian Sweet</span>
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80" alt="Gulab Jamun">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Gulab Jamun</h3>
+            <p>Hot gulab jamun soaked in aromatic sugar syrup.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>6 min</span>
+              <span>Classic</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹69</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="combo" data-type="nonveg" data-price="699">
+          <div class="menu-food-img">
+            <span class="menu-food-badge nonveg">Family</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Family Combo">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Family Chicken Combo</h3>
+            <p>Chicken biryani, butter chicken, naan, drinks and dessert for four.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>40 min</span>
+              <span>Bestseller</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹699</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="combo" data-type="veg" data-price="599">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Family</span>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Veg Family Combo">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Veg Family Combo</h3>
+            <p>Paneer, dal, rice, naan, salad, drinks and dessert for four.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>35 min</span>
+              <span>Family</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹599</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-food-card" data-category="combo" data-type="veg" data-price="899">
+          <div class="menu-food-img">
+            <span class="menu-food-badge veg">Village Pack</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Village Delivery Combo">
+          </div>
+
+          <div class="menu-food-body">
+            <h3>Village Celebration Combo</h3>
+            <p>Special combo for village delivery including biryani, curry, naan and sweets.</p>
+
+            <div class="menu-food-meta">
+              <span>★★★★★</span>
+              <span>60 min</span>
+              <span>Bulk Order</span>
+            </div>
+
+            <div class="menu-food-bottom">
+              <strong>₹899</strong>
+              <button class="add-cart-btn">Add</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pagination">
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+        <button>5</button>
+      </div>
+
+    </div>
+
+    <aside class="menu-sidebar">
+
+      <h3>Food Categories</h3>
+
+      <ul class="sidebar-category-list">
+        <li><button class="category-filter active" data-category="all">All Items</button></li>
+        <li><button class="category-filter" data-category="biryani">Biryani</button></li>
+        <li><button class="category-filter" data-category="mughlai">Mughlai</button></li>
+        <li><button class="category-filter" data-category="north-indian">North Indian</button></li>
+        <li><button class="category-filter" data-category="chinese">Chinese</button></li>
+        <li><button class="category-filter" data-category="fast-food">Fast Food</button></li>
+        <li><button class="category-filter" data-category="rolls">Rolls</button></li>
+        <li><button class="category-filter" data-category="pizza">Pizza</button></li>
+        <li><button class="category-filter" data-category="drinks">Drinks</button></li>
+        <li><button class="category-filter" data-category="desserts">Desserts</button></li>
+        <li><button class="category-filter" data-category="combo">Family Combo</button></li>
+      </ul>
+
+      <div class="cart-summary-box">
+        <h3>Your Cart</h3>
+
+        <div class="cart-body"></div>
+
+        <p>
+          <span>Total</span>
+          <strong class="cart-total-price">₹0</strong>
+        </p>
+
+        <button class="btn primary-btn whatsapp-checkout">
+          Order on WhatsApp
+        </button>
+      </div>
+
+    </aside>
+
+  </div>
+</section>
+<section class="section today-special-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Today Special</span>
+      <h2>Chef Recommended Food Deals</h2>
+      <p>
+        These are our selected dishes for today. Perfect for lunch, dinner,
+        family order, takeaway and village delivery.
+      </p>
+    </div>
+
+    <div class="offers-grid">
+
+      <div class="offer-card">
+        <div class="offer-badge">Best Seller</div>
+        <h3>Royal Biryani Meal</h3>
+        <p>
+          Chicken dum biryani, raita, salad, chutney and cold drink.
+        </p>
+
+        <ul>
+          <li>✔ Serves 1 person</li>
+          <li>✔ Freshly cooked</li>
+          <li>✔ Available for delivery</li>
+        </ul>
+
+        <div class="offer-price">
+          <del>₹320</del>
+          <strong>₹249</strong>
+        </div>
+
+        <a href="https://wa.me/918052375063?text=I%20want%20Royal%20Biryani%20Meal" target="_blank" class="btn primary-btn">
+          Order Now
+        </a>
+      </div>
+
+      <div class="offer-card dark-offer-card">
+        <div class="offer-badge">Village Special</div>
+        <h3>Village Family Pack</h3>
+        <p>
+          Large combo with biryani, curry, naan, salad and dessert.
+        </p>
+
+        <ul>
+          <li>✔ Serves 6-8 people</li>
+          <li>✔ Strong packaging</li>
+          <li>✔ Village delivery available</li>
+        </ul>
+
+        <div class="offer-price">
+          <del>₹1299</del>
+          <strong>₹999</strong>
+        </div>
+
+        <a href="https://wa.me/918052375063?text=I%20want%20Village%20Family%20Pack" target="_blank" class="btn light-btn">
+          WhatsApp Order
+        </a>
+      </div>
+
+      <div class="offer-card">
+        <div class="offer-badge">Party Combo</div>
+        <h3>Birthday Snacks Pack</h3>
+        <p>
+          Burgers, fries, rolls, cold drinks and dessert combo for small parties.
+        </p>
+
+        <ul>
+          <li>✔ Custom quantity</li>
+          <li>✔ Advance booking</li>
+          <li>✔ Suitable for birthdays</li>
+        </ul>
+
+        <div class="offer-price">
+          <span>Starting From</span>
+          <strong>₹1499</strong>
+        </div>
+
+        <a href="booking.html" class="btn primary-btn">
+          Book Party Food
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="section extra-menu-showcase">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Recommended</span>
+      <h2>Customers Also Love</h2>
+      <p>
+        Add these popular items with your current food order for a complete meal.
+      </p>
+    </div>
+
+    <div class="food-grid">
+
+      <div class="food-card" data-category="north-indian" data-type="veg" data-price="40">
+        <div class="food-img-box">
+          <span class="food-type veg">Veg</span>
+          <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=900&q=80" alt="Butter Naan">
+        </div>
+
+        <div class="food-content">
+          <div class="food-title-row">
+            <h3>Butter Naan</h3>
+            <span>★★★★★</span>
+          </div>
+
+          <p>Soft naan brushed with butter, perfect with curry and paneer dishes.</p>
+
+          <div class="food-price-row">
+            <strong>₹40</strong>
+            <button class="add-cart-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card" data-category="drinks" data-type="veg" data-price="49">
+        <div class="food-img-box">
+          <span class="food-type veg">Drink</span>
+          <img src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?auto=format&fit=crop&w=900&q=80" alt="Lemon Soda">
+        </div>
+
+        <div class="food-content">
+          <div class="food-title-row">
+            <h3>Fresh Lemon Soda</h3>
+            <span>★★★★☆</span>
+          </div>
+
+          <p>Refreshing lemon soda with mint, ice and sweet-salty flavour.</p>
+
+          <div class="food-price-row">
+            <strong>₹49</strong>
+            <button class="add-cart-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card" data-category="desserts" data-type="veg" data-price="89">
+        <div class="food-img-box">
+          <span class="food-type veg">Sweet</span>
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80" alt="Ice Cream">
+        </div>
+
+        <div class="food-content">
+          <div class="food-title-row">
+            <h3>Vanilla Ice Cream</h3>
+            <span>★★★★☆</span>
+          </div>
+
+          <p>Classic vanilla ice cream served with chocolate syrup and nuts.</p>
+
+          <div class="food-price-row">
+            <strong>₹89</strong>
+            <button class="add-cart-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card" data-category="fast-food" data-type="veg" data-price="119">
+        <div class="food-img-box">
+          <span class="food-type veg">Snack</span>
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80" alt="Chaat">
+        </div>
+
+        <div class="food-content">
+          <div class="food-title-row">
+            <h3>Samosa Chaat</h3>
+            <span>★★★★★</span>
+          </div>
+
+          <p>Crispy samosa served with curd, chutney, onion and masala.</p>
+
+          <div class="food-price-row">
+            <strong>₹119</strong>
+            <button class="add-cart-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="section ai-recommendation-section">
+  <div class="container ai-grid">
+
+    <div class="ai-content">
+      <span class="section-label">Smart Food Suggestion</span>
+      <h2>Choose Food According To Your Mood</h2>
+
+      <p>
+        This frontend-only smart recommendation section makes the menu page feel
+        modern and interactive for customers.
+      </p>
+
+      <div class="mood-grid">
+        <button>😋 Hungry</button>
+        <button>❤️ Family Dinner</button>
+        <button>🥳 Party</button>
+        <button>🌶 Spicy</button>
+        <button>🥗 Light Meal</button>
+        <button>🍰 Dessert Mood</button>
+        <button>🏢 Office Lunch</button>
+        <button>🚚 Village Order</button>
+      </div>
+
+      <a href="food-details.html" class="btn primary-btn">
+        View Food Details
+      </a>
+    </div>
+
+    <div class="ai-card">
+      <h3>Recommended For You</h3>
+
+      <div class="recommend-item">
+        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=300&q=80" alt="Butter Chicken">
+        <div>
+          <h4>Butter Chicken</h4>
+          <p>Best Match • 98%</p>
+        </div>
+      </div>
+
+      <div class="recommend-item">
+        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=300&q=80" alt="Paneer Tikka">
+        <div>
+          <h4>Paneer Tikka</h4>
+          <p>Chef Choice</p>
+        </div>
+      </div>
+
+      <div class="recommend-item">
+        <img src="https://images.unsplash.com/photo-1563379091339-03246963d51a?auto=format&fit=crop&w=300&q=80" alt="Biryani">
+        <div>
+          <h4>Chicken Biryani</h4>
+          <p>Most Ordered</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="section customer-review-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Menu Reviews</span>
+      <h2>What Customers Say About Our Food</h2>
+      <p>
+        Customer feedback helps build trust and makes the menu page feel real.
+      </p>
+    </div>
+
+    <div class="review-slider" id="reviewSlider">
+
+      <div class="review-card active">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Chicken biryani and butter chicken are amazing. Food was fresh,
+          well packed and delivered on time.”
+        </p>
+
+        <div class="review-user">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Customer">
+          <div>
+            <h4>Rahul Singh</h4>
+            <span>Regular Customer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “We ordered village family pack for guests. Quantity, taste and
+          packaging were very good.”
+        </p>
+
+        <div class="review-user">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Customer">
+          <div>
+            <h4>Sana Khan</h4>
+            <span>Village Delivery Customer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Paneer tikka, pizza and cold coffee are my favourites. Menu has
+          many options and prices are also good.”
+        </p>
+
+        <div class="review-user">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Customer">
+          <div>
+            <h4>Amit Verma</h4>
+            <span>Food Lover</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="review-dots">
+      <button class="review-dot active" data-review="0"></button>
+      <button class="review-dot" data-review="1"></button>
+      <button class="review-dot" data-review="2"></button>
+    </div>
+
+  </div>
+</section>
+<section class="section faq-section">
+  <div class="container faq-container">
+
+    <div class="section-heading">
+      <span class="section-label">Menu FAQ</span>
+      <h2>Questions About Food Ordering</h2>
+      <p>
+        Read common questions about menu items, cart, WhatsApp checkout,
+        village delivery and bulk food orders.
+      </p>
+    </div>
+
+    <div class="faq-wrapper">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I order directly from this menu page?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes. Add food items to cart and click the WhatsApp checkout button.
+            Your order summary will open in WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you provide veg and non-veg filters?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes. You can filter food items by veg, non-veg, category and price
+            range using the menu filter options.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I order food for village delivery?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes. Village delivery is available for selected nearby villages with
+            minimum order value and restaurant confirmation.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you accept bulk food orders?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes. We accept bulk orders for families, parties, school events,
+            office lunches and nearby village functions.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container newsletter-wrapper">
+
+    <div class="newsletter-content">
+      <span class="section-label">Food Updates</span>
+
+      <h2>Get Latest Menu Offers</h2>
+
+      <p>
+        Subscribe to get updates about new dishes, weekend offers, combo packs,
+        village delivery food packages and festival discounts.
+      </p>
+
+      <ul class="newsletter-list">
+        <li>✔ New dish launch alerts</li>
+        <li>✔ Weekend combo offers</li>
+        <li>✔ Village delivery updates</li>
+        <li>✔ Birthday and party food packages</li>
+      </ul>
+    </div>
+
+    <div class="newsletter-box">
+      <form id="newsletterForm">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="input-group">
+          <label>City / Village</label>
+          <input type="text" placeholder="Enter your location">
+        </div>
+
+        <button type="submit" class="btn primary-btn">Subscribe Now</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<section class="final-cta-section">
+  <div class="container">
+    <span>Fresh Food • WhatsApp Order • Village Delivery</span>
+
+    <h2>Ready To Order Your Favourite Food?</h2>
+
+    <p>
+      Add items to cart, checkout on WhatsApp, call our restaurant or book a
+      table for dine-in.
+    </p>
+
+    <div class="cta-buttons">
+      <a href="menu.html" class="btn primary-btn">Continue Ordering</a>
+      <a href="booking.html" class="btn secondary-btn">Book Table</a>
+      <a href="tel:918052375063" class="btn outline-btn">Call Now</a>
+      <a href="https://wa.me/918052375063" target="_blank" class="btn whatsapp-btn">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-column">
+        <a href="index.html" class="footer-logo">
+          <h2>🍽 CityBite</h2>
+          <span>Village Kitchen</span>
+        </a>
+
+        <p>
+          CityBite Village Kitchen is a premium family restaurant serving
+          fresh food, city delivery, village delivery, takeaway, catering and
+          party food packages.
+        </p>
+
+        <div class="footer-social">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="food-details.html">Food Details</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="village-delivery.html">Village Delivery</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Food Categories</h3>
+
+        <ul>
+          <li>Biryani</li>
+          <li>Mughlai</li>
+          <li>North Indian</li>
+          <li>Chinese</li>
+          <li>Fast Food</li>
+          <li>Pizza</li>
+          <li>Rolls</li>
+          <li>Desserts</li>
+          <li>Village Combos</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Information</h3>
+
+        <ul class="footer-contact">
+          <li>
+            <strong>Address</strong><br>
+            Mau, Uttar Pradesh, India
+          </li>
+
+          <li>
+            <strong>Phone</strong><br>
+            <a href="tel:918052375063">918052375063</a>
+          </li>
+
+          <li>
+            <strong>Email</strong><br>
+            <a href="mailto:abdulmaazmurtaza0522@gmail.com">
+              abdulmaazmurtaza0522@gmail.com
+            </a>
+          </li>
+
+          <li>
+            <strong>Working Hours</strong><br>
+            10:00 AM - 11:00 PM
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        © <span class="current-year"></span> CityBite Village Kitchen.
+        All Rights Reserved.
+      </div>
+
+      <div>
+        Designed & Developed By
+        <strong>Abdul Maaz Murtaza</strong>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<div class="cart-overlay"></div>
+
+<div class="cart-sidebar">
+  <div class="cart-header">
+    <h3>Your Food Cart</h3>
+    <button class="cart-close">×</button>
+  </div>
+
+  <div class="cart-body"></div>
+
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <strong class="cart-total-price">₹0</strong>
+    </div>
+
+    <button class="btn primary-btn whatsapp-checkout full-btn">
+      Checkout On WhatsApp
+    </button>
+  </div>
+</div>
+
+<a href="https://wa.me/918052375063" target="_blank" class="floating-whatsapp">💬</a>
+
+<a href="tel:918052375063" class="floating-call">📞</a>
+
+<button id="scrollTopBtn" class="scroll-top-btn">↑</button>
+
+<div class="cookie-banner">
+  <div>
+    <h3>🍪 Cookie Notice</h3>
+    <p>
+      We use cookies to improve your website experience and food recommendations.
+    </p>
+  </div>
+
+  <div class="cookie-buttons">
+    <button class="cookie-accept">Accept</button>
+    <button class="cookie-decline">Decline</button>
+  </div>
+</div>
+
+<div class="preloader">
+  <div class="loader-circle"></div>
+  <h2>CityBite Village Kitchen</h2>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
